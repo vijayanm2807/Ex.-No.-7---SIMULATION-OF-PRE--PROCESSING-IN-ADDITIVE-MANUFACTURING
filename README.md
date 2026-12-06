@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 5/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -38,15 +38,23 @@
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
-## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
-
 ## Output:
+<img width="1077" height="574" alt="Screenshot 2026-12-06 123106" src="https://github.com/user-attachments/assets/33352918-b37f-4466-b4d0-3aae1559db46" />
+<img width="1036" height="557" alt="Screenshot 2026-12-06 123145" src="https://github.com/user-attachments/assets/b8f2f930-8317-4468-b84c-82c8b0192cd9" />
+<img width="1055" height="580" alt="Screenshot 2026-12-06 123154" src="https://github.com/user-attachments/assets/31be633c-09ce-4fa8-aa49-a86ed5a6fca5" />
+<img width="1052" height="571" alt="Screenshot 2026-12-06 123206" src="https://github.com/user-attachments/assets/6fc6bb48-7242-4a2c-97bf-ca2b8762744c" />
+<img width="1055" height="555" alt="Screenshot 2026-12-06 123216" src="https://github.com/user-attachments/assets/6b78aa45-257e-45f6-9683-3f27b60fa2a3" />
+<img width="1066" height="573" alt="Screenshot 2026-12-06 123231" src="https://github.com/user-attachments/assets/6b7e3b92-4cef-4cdf-a5b8-eb3c0367a635" />
 
-### Name:
-### Register Number:
+
+
+
+
+
+
+
+### Name:m.vijayan
+### Register Number:26018999
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
